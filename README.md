@@ -8,8 +8,8 @@
 
 [![Version](https://img.shields.io/github/v/release/techygeekshome/Ultimate-Settings-Panel?label=version&color=4c9bff)](https://github.com/techygeekshome/Ultimate-Settings-Panel/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)](#-download--run)
-[![Web edition](https://img.shields.io/badge/web%20edition-live-3fca86)](https://techygeekshome.info/ultimate-settings-panel-online/)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Web edition](https://img.shields.io/badge/web%20edition-live-3fca86)](https://techygeekshome.info/ultimate-settings-panel-online/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#-download--run) · [Features](#-what-it-does) · [Video](#-see-it-in-action) · [Screenshots](#-screenshots) · [How it works](#%EF%B8%8F-how-launching-works) · [Build from source](#-build-from-source) · [Changelog](CHANGELOG.md)
@@ -48,8 +48,8 @@ The short version. Search, run and copy, in under a minute.
 
 | Edition | What it is | Get it |
 | --- | --- | --- |
-| 🖥️ **Windows app** *(recommended)* | Native app — every card has a **Run** button that launches the tool or setting directly. Windows 10 & 11. | [**Download for Windows**](https://techygeekshome.info/product/ultimate-settings-panel-app/) — free |
-| 🌐 **Web edition** | Runs straight in your browser, on any device. Use **Copy** / **Get .bat** for classic commands. | [**Open the web edition**](https://techygeekshome.info/ultimate-settings-panel-online/) |
+| 🖥️ **Windows app** *(recommended)* | Native app — every card has a **Run** button that launches the tool or setting directly. Windows 10 & 11. | [**Download for Windows**](https://techygeekshome.info/product/ultimate-settings-panel-app/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel) — free |
+| 🌐 **Web edition** | Runs straight in your browser, on any device. Use **Copy** / **Get .bat** for classic commands. | [**Open the web edition**](https://techygeekshome.info/ultimate-settings-panel-online/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel) |
 
 > [!NOTE]
 > **First run of the Windows app:** if you see a blue *"Windows protected your PC"* box, that's only because the app isn't code-signed — click **More info → Run anyway**. A few items (SFC, DISM, network resets) need **Run as administrator** (right-click the app).
@@ -90,7 +90,7 @@ Two HTML files, and they are not the same file:
 | File | What it is |
 |---|---|
 | `panel.html` | The desktop panel. `main.go` embeds it, so this is what ships inside the `.exe`. |
-| `index.html` | The web edition. Open it in a browser, or [run it on the site](https://techygeekshome.info/ultimate-settings-panel-online/). Nothing else needed. |
+| `index.html` | The web edition. Open it in a browser, or [run it on the site](https://techygeekshome.info/ultimate-settings-panel-online/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel). Nothing else needed. |
 
 The desktop build is otherwise the same panel in a WebView2 window. The only thing the Go
 side adds is answering "is there a newer version?", because a page loaded from a `data:`
@@ -117,7 +117,7 @@ See [`CHANGELOG.md`](CHANGELOG.md) for the full list.
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/Ultimate-Settings-Panel/issues) or [get in touch](https://techygeekshome.info/contact/).
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/Ultimate-Settings-Panel/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel).
 
 ## 📄 License
 
@@ -129,8 +129,8 @@ Ultimate Settings Panel is free to download and use. This is proprietary freewar
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
