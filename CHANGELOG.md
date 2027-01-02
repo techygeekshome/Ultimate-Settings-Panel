@@ -3,6 +3,18 @@
 All notable changes to Ultimate Settings Panel are documented here.
 This project loosely follows [Keep a Changelog](https://keepachangelog.com/) and [Semantic Versioning](https://semver.org/).
 
+## [8.1.0] - 2027-01-02
+
+### Added
+- **Guides**, in the top bar: five articles on our website that suit this app. The list is
+  built in, and a page opens in your browser only when you click it.
+- **See what's new**, shown once after an update. It opens this app's page on our website.
+
+### Changed
+- Links to our website say which app they came from, so we can count visits. They say nothing
+  about you, and the app itself sends nothing.
+
+---
 ## [8.0.4] - 2026-08-29
 
 ### Removed

@@ -115,6 +115,15 @@ Rebuilt from the ground up: a native Windows app **and** a portable web app (the
 
 See [`CHANGELOG.md`](CHANGELOG.md) for the full list.
 
+## Guides and links to our website
+
+The **Guides** button lists five of our articles, and **See what's new** shows once after an update.
+The list is built in, and a page only opens in your browser when you click it. If you click a link to
+our website, the link says which app it came from, so we can count visits. It says nothing about you,
+and the app itself sends nothing.
+
+---
+
 ## 🐛 Support & contributing
 
 Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/Ultimate-Settings-Panel/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=ultimate-settings-panel).

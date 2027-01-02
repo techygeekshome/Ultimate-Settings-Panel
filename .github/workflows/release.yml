@@ -153,6 +153,7 @@ jobs:
         with:
           tag_name: ${{ steps.ver.outputs.tag }}
           name: Ultimate Settings Panel ${{ steps.ver.outputs.version }}
+          draft: true
           generate_release_notes: true
           files: |
             Ultimate-Settings-Panel.zip
