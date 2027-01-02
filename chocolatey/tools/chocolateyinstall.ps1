@@ -6,8 +6,8 @@ $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $packageArgs = @{
   packageName    = 'ultimate-settings-panel'
   unzipLocation  = $toolsDir
-  url            = 'https://github.com/techygeekshome/Ultimate-Settings-Panel/releases/download/v8.0.1/Ultimate-Settings-Panel.zip'
-  checksum       = '975d3c213d8094bb5ad332c89c67a3a2fd440ea42aef3ebb1372ad9984ae8e3e'
+  url            = 'https://github.com/techygeekshome/Ultimate-Settings-Panel/releases/download/v8.1.0/Ultimate-Settings-Panel.zip'
+  checksum       = 'd45f242b683c0ea358e9c9468b045369b96c9246bb1e552efe3e0fb2387284b6'
   checksumType   = 'sha256'
 }
 
