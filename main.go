@@ -21,6 +21,7 @@ import (
 	"fmt"
 	"net/http"
 	"os"
+	"path/filepath"
 	"regexp"
 	"strconv"
 	"strings"
@@ -33,7 +34,7 @@ import (
 
 // Version of this build. The About box reads it from here rather than hard-coding it in
 // the HTML, so there is exactly one place to change at release time.
-const Version = "8.0.4"
+const Version = "8.1.0"
 
 const (
 	githubOwner = "techygeekshome"
@@ -46,6 +47,7 @@ const (
 var panelHTML string
 
 func main() {
+	updated := justUpdated() // before the window, which makes the folder this looks for
 	w := webview2.NewWithOptions(webview2.WebViewOptions{
 		Debug:     false,
 		AutoFocus: true,
@@ -72,6 +74,9 @@ func main() {
 	// with the binary they are running inside.
 	w.Init(`window.uspVersion = ` + jsString(Version) + `;`)
 
+	// The page offers "See what's new" when this is true. It opens nothing by itself.
+	w.Init(fmt.Sprintf(`window.uspUpdated = %t;`, updated))
+
 	// The page calls this, and only from the "Check for updates" button.
 	w.Bind("uspCheckUpdate", checkForUpdate)
 
@@ -85,6 +90,27 @@ func main() {
 	// is the only thing an opaque origin costs here.
 	w.Navigate("data:text/html;base64," + base64.StdEncoding.EncodeToString([]byte(panelHTML)))
 	w.Run()
+}
+
+// justUpdated notes the running version in a small file. It is true the first time an updated
+// copy is opened, and never on a first run. Versions before 8.1.0 kept no note, so the folder
+// WebView2 makes for this program stands in for one.
+func justUpdated() bool {
+	folder := filepath.Join(os.Getenv("LOCALAPPDATA"), "TechyGeeksHome", "Ultimate Settings Panel")
+	file := filepath.Join(folder, "last-version.txt")
+	last, err := os.ReadFile(file)
+	if string(last) == Version {
+		return false
+	}
+	usedBefore := err == nil
+	if exe, e := os.Executable(); !usedBefore && e == nil {
+		_, e = os.Stat(filepath.Join(os.Getenv("APPDATA"), filepath.Base(exe)))
+		usedBefore = e == nil
+	}
+	if os.MkdirAll(folder, 0o755) != nil || os.WriteFile(file, []byte(Version), 0o644) != nil {
+		return false // offering it every time would be worse than not offering it
+	}
+	return usedBefore
 }
 
 // updateResult is the shape panel.html expects back. Field names are fixed by the page.
